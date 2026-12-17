@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-16T18:31:07.582155+00:00",
+  "run_at": "2026-12-17T14:44:43.209448+00:00",
   "results": [
     {
       "id": "pendle-analyzer",
@@ -76,8 +76,8 @@
       "name": "Slab Cracker",
       "repo": "FG-CollectLabs/slab-cracker-frontend",
       "status": "warn",
-      "message": "No commits in 210 days",
-      "last_commit_age_days": 210,
+      "message": "No commits in 211 days",
+      "last_commit_age_days": 211,
       "open_issues": 0,
       "last_ci_status": "success"
     },
