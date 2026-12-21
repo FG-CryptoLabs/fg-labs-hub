@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-20T13:55:59.018216+00:00",
+  "run_at": "2026-12-21T17:23:47.754568+00:00",
   "results": [
     {
       "id": "pendle-analyzer",
@@ -46,8 +46,8 @@
       "name": "EV Calculator",
       "repo": "FG-CollectLabs/ev-calculator",
       "status": "warn",
-      "message": "No commits in 201 days",
-      "last_commit_age_days": 201,
+      "message": "No commits in 203 days",
+      "last_commit_age_days": 203,
       "open_issues": 0,
       "last_ci_status": "success"
     },
@@ -76,8 +76,8 @@
       "name": "Slab Cracker",
       "repo": "FG-CollectLabs/slab-cracker-frontend",
       "status": "warn",
-      "message": "No commits in 214 days",
-      "last_commit_age_days": 214,
+      "message": "No commits in 215 days",
+      "last_commit_age_days": 215,
       "open_issues": 0,
       "last_ci_status": "success"
     },
@@ -106,8 +106,8 @@
       "name": "Collect Storefront",
       "repo": "FG-CollectShop/fg-collect-storefront",
       "status": "warn",
-      "message": "No commits in 230 days",
-      "last_commit_age_days": 230,
+      "message": "No commits in 232 days",
+      "last_commit_age_days": 232,
       "open_issues": 0,
       "last_ci_status": "failure"
     },
